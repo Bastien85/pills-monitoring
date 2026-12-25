@@ -1,0 +1,97 @@
+{
+  "today": "Aujourd'hui",
+  "take": "Je l'ai pris",
+  "takenAt": "Pris à",
+  "list": {
+    "title": "Mes médicaments",
+    "emptyTitle": "Aucun médicament",
+    "emptyText": "Ajoute ton premier médicament pour commencer.",
+    "add": "Ajouter un médicament"
+  },
+  "form": {
+    "createTitle": "Nouveau médicament",
+    "editTitle": "Modifier",
+    "name": "Nom",
+    "namePlaceholder": "Ex. Doliprane",
+    "color": "Couleur",
+    "frequency": "Fréquence",
+    "times": "Heures de prise",
+    "addTime": "+ Ajouter une heure",
+    "removeTime": "Retirer {{time}}",
+    "every": "Tous les {{every}} jours",
+    "less": "Moins de jours",
+    "more": "Plus de jours",
+    "startDate": "À partir du {{date}}",
+    "save": "Enregistrer",
+    "delete": "Supprimer"
+  },
+  "frequency": {
+    "daily": "Tous les jours",
+    "weekdays": "Certains jours",
+    "interval": "Tous les X jours",
+    "intervalSummary": "Tous les {{every}} jours, depuis le {{date}}"
+  },
+  "errors": {
+    "nameRequired": "Indique le nom du médicament.",
+    "timeRequired": "Ajoute au moins une heure de prise.",
+    "dayRequired": "Choisis au moins un jour."
+  },
+  "deleteDialog": {
+    "title": "Supprimer {{name}} ?",
+    "text": "Ce médicament sera définitivement supprimé.",
+    "cancel": "Annuler",
+    "confirm": "Supprimer"
+  },
+  "colors": {
+    "coral": "Corail",
+    "orange": "Orange",
+    "green": "Vert",
+    "blue": "Bleu",
+    "violet": "Violet",
+    "pink": "Rose"
+  },
+  "days": {
+    "short": {
+      "0": "dim.",
+      "1": "lun.",
+      "2": "mar.",
+      "3": "mer.",
+      "4": "jeu.",
+      "5": "ven.",
+      "6": "sam."
+    },
+    "initial": {
+      "0": "D",
+      "1": "L",
+      "2": "M",
+      "3": "M",
+      "4": "J",
+      "5": "V",
+      "6": "S"
+    }
+  },
+  "todayScreen": {
+    "medications": "Médicaments",
+    "progress": "{{taken}} sur {{total}} pris",
+    "allTaken": "Tout est pris, bravo !",
+    "emptyTitle": "Rien à prendre aujourd'hui",
+    "emptyText": "Profite de ta journée !",
+    "undoLabel": "{{name}}, pris à {{time}}. Annuler la prise",
+    "takeLabel": "{{name}} de {{time}}, je l'ai pris"
+  },
+  "undoDialog": {
+    "title": "Annuler cette prise ?",
+    "text": "{{name}} de {{time}} sera de nouveau à prendre.",
+    "cancel": "Non",
+    "confirm": "Oui, annuler"
+  },
+  "reminder": {
+    "title": "C'est l'heure de ton médicament",
+    "body": "{{name}} · {{time}}",
+    "channel": "Rappels"
+  },
+  "permission": {
+    "text": "Les notifications sont bloquées : tu ne recevras aucun rappel.",
+    "action": "Activer"
+  }
+}
